@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music App UI Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fa-brands fa-spotify"></i>
+                <span>MusicApp</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><i class="fa-solid fa-house"></i> Home</li>
+                <li><i class="fa-solid fa-magnifying-glass"></i> Search</li>
+                <li><i class="fa-solid fa-book"></i> Your Library</li>
+            </ul>
+            <div class="playlists">
+                <h4>Playlists</h4>
+                <ul>
+                    <li>Chill Vibes</li>
+                    <li>Workout Mix</li>
+                    <li>Coding Focus</li>
+                    <li>Top 50 Global</li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="main-view">
+            <header class="top-bar">
+                <div class="nav-arrows">
+                    <i class="fa-solid fa-chevron-left"></i>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </div>
+                <div class="user-profile">
+                    <i class="fa-regular fa-user"></i> Profile
+                </div>
+            </header>
+
+            <section class="content-section">
+                <h2>Good Afternoon</h2>
+                <div class="card-grid">
+                    <div class="music-card">
+                        <div class="card-image"></div>
+                        <h3>Daily Mix 1</h3>
+                        <p>Made for you</p>
+                    </div>
+                    <div class="music-card">
+                        <div class="card-image"></div>
+                        <h3>Discover Weekly</h3>
+                        <p>New music tailored to you.</p>
+                    </div>
+                    <div class="music-card">
+                        <div class="card-image"></div>
+                        <h3>Lo-Fi Beats</h3>
+                        <p>Beats to relax and study to.</p>
+                    </div>
+                    <div class="music-card">
+                        <div class="card-image"></div>
+                        <h3>Release Radar</h3>
+                        <p>Catch up on the latest.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="playbar">
+        <div class="now-playing">
+            <div class="album-art"></div>
+            <div class="track-info">
+                <h4>Song Title</h4>
+                <p>Artist Name</p>
+            </div>
+            <i class="fa-regular fa-heart"></i>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-backward-step"></i>
+                <i class="fa-solid fa-circle-play play-btn"></i>
+                <i class="fa-solid fa-forward-step"></i>
+                <i class="fa-solid fa-repeat"></i>
+            </div>
+            <div class="progress-bar-container">
+                <span class="time">1:23</span>
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+                <span class="time">3:45</span>
+            </div>
+        </div>
+
+        <div class="extra-controls">
+            <i class="fa-solid fa-microphone"></i>
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-solid fa-volume-high"></i>
+            <div class="volume-bar">
+                <div class="volume-progress"></div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
